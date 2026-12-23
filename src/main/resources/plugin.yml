@@ -1,0 +1,14 @@
+name: UltimaAlba
+version: 2.0.0
+main: alba.UltimaAlba
+api-version: '26.3'
+author: M1styc
+description: Survival cooperativa a ondate nell'apocalisse.
+commands:
+  apo:
+    description: Menu e comandi di Ultima Alba
+    usage: /apo [stato|start|stop|base|diario]
+    permission: ultimaalba.use
+permissions:
+  ultimaalba.use:
+    default: true

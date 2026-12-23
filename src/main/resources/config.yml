@@ -1,0 +1,20 @@
+minuti-tra-ondate: 20
+ondate-boss: 8
+stato:
+  livello: 1
+  ondata: 1
+  attivo: false
+  secondi: 1200
+  generatore: 100.0
+# Bilanciamento consigliato per gruppi da 4-5 giocatori.
+ondate:
+  giocatori-riferimento: 4
+  nemici-base: 8
+  nemici-per-giocatore: 3
+  massimo-per-giocatore: 14
+  intervallo-spawn-tick: 30
+  durata-minima-secondi: 150
+  recupero-mob-bloccati-secondi: 25
+  # I nemici rompono blocchi attraversabili già dalla prima ondata.
+  # Soglie di durezza massima: livello 1=2.5, livello 2=4.5, livello 3=10.
+  distruzione_blocchi: true
